@@ -1,0 +1,1928 @@
+2026-06-08 17:07:34 - src.config - INFO - ==================================================
+2026-06-08 17:07:34 - src.config - INFO - 开始数据预处理流程
+2026-06-08 17:07:34 - src.config - INFO - ==================================================
+2026-06-08 17:07:34 - src.config - INFO - 开始加载原始数据
+2026-06-08 17:07:34 - src.config - INFO - 加载简历数据: 35 条
+2026-06-08 17:07:34 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'name' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'education' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'skills' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'city' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'certificates' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'project_experience' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - WARNING - resumes.csv 字段 'self_description' 存在 1 个空值
+2026-06-08 17:07:34 - src.config - INFO - 空值填充完成
+2026-06-08 17:07:34 - src.config - INFO - 空值填充完成
+2026-06-08 17:07:34 - src.config - INFO - 加载停用词 342 个
+2026-06-08 17:07:34 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-08 17:07:34 - src.config - INFO - ------------------------------
+2026-06-08 17:07:34 - src.config - INFO - 预处理简历数据
+2026-06-08 17:07:36 - src.config - INFO - 简历预处理完成，输出 35 条
+2026-06-08 17:07:36 - src.config - INFO - ------------------------------
+2026-06-08 17:07:36 - src.config - INFO - 预处理岗位数据
+2026-06-08 17:07:36 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-08 17:07:36 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-08 17:07:36 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-08 17:07:36 - src.config - INFO - ==================================================
+2026-06-08 17:07:36 - src.config - INFO - 预处理完成！
+2026-06-08 17:07:36 - src.config - INFO - 简历输出字段: ['resume_id', 'name', 'education', 'major', 'skills', 'experience_years', 'city', 'expected_salary', 'certificates', 'project_experience', 'self_description', 'segmented_text']
+2026-06-08 17:07:36 - src.config - INFO - 岗位输出字段: ['job_id', 'job_title', 'company', 'required_education', 'required_skills', 'min_experience_years', 'city', 'salary', 'preferred_certificates', 'job_description', 'segmented_text']
+2026-06-08 17:07:36 - src.config - INFO - 
+简历分词样例:
+Python SQL 数据分析 电商 销售 数据分析 熟悉 Python SQL 实习 经验 计算机科学 技术...
+2026-06-08 17:07:36 - src.config - INFO - 
+岗位分词样例:
+数据 分析师 Python SQL 数据分析 业务 数据 提取 清洗 数据 报告...
+2026-06-08 17:11:44 - config - INFO - ==================================================
+2026-06-08 17:11:44 - config - INFO - 开始数据预处理流程
+2026-06-08 17:11:44 - config - INFO - ==================================================
+2026-06-08 17:11:44 - config - INFO - 开始加载原始数据
+2026-06-08 17:11:44 - config - INFO - 加载简历数据: 35 条
+2026-06-08 17:11:44 - config - INFO - 加载岗位数据: 10 条
+2026-06-08 17:11:44 - config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-08 17:11:44 - config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-08 17:11:44 - config - WARNING - 过滤 1 条: name 为空
+2026-06-08 17:11:44 - config - WARNING - 过滤 1 条: education 为空
+2026-06-08 17:11:44 - config - WARNING - 过滤 1 条: city 为空
+2026-06-08 17:11:44 - config - INFO - 简历清理完成: 保留 32 条，移除 3 条
+2026-06-08 17:11:44 - config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-08 17:11:44 - config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-08 17:11:44 - config - INFO - 加载停用词 342 个
+2026-06-08 17:11:44 - config - INFO - 加载技能别名映射 68 条
+2026-06-08 17:11:44 - config - INFO - ------------------------------
+2026-06-08 17:11:44 - config - INFO - 预处理简历数据
+2026-06-08 17:11:45 - config - INFO - 简历预处理完成，输出 32 条
+2026-06-08 17:11:45 - config - INFO - ------------------------------
+2026-06-08 17:11:45 - config - INFO - 预处理岗位数据
+2026-06-08 17:11:45 - config - INFO - 岗位预处理完成，输出 10 条
+2026-06-08 17:11:46 - config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-08 17:11:46 - config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-08 17:11:46 - config - INFO - ==================================================
+2026-06-08 17:11:46 - config - INFO - 预处理完成！
+2026-06-08 17:11:46 - config - INFO - 最终简历数: 32
+2026-06-08 17:11:46 - config - INFO - 最终岗位数: 10
+2026-06-08 17:12:18 - config - INFO - ==================================================
+2026-06-08 17:12:18 - config - INFO - 开始数据预处理流程
+2026-06-08 17:12:18 - config - INFO - ==================================================
+2026-06-08 17:12:18 - config - INFO - 开始加载原始数据
+2026-06-08 17:12:18 - config - INFO - 加载简历数据: 35 条
+2026-06-08 17:12:18 - config - INFO - 加载岗位数据: 10 条
+2026-06-08 17:12:18 - config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-08 17:12:18 - config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-08 17:12:18 - config - WARNING - 过滤 1 条: name 为空
+2026-06-08 17:12:18 - config - WARNING - 过滤 1 条: education 为空
+2026-06-08 17:12:18 - config - WARNING - 过滤 1 条: city 为空
+2026-06-08 17:12:18 - config - INFO - 简历清理完成: 保留 32 条，移除 3 条
+2026-06-08 17:12:18 - config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-08 17:12:18 - config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-08 17:12:18 - config - INFO - 加载停用词 342 个
+2026-06-08 17:12:18 - config - INFO - 加载技能别名映射 68 条
+2026-06-08 17:12:18 - config - INFO - ------------------------------
+2026-06-08 17:12:18 - config - INFO - 预处理简历数据
+2026-06-08 17:12:19 - config - INFO - 简历预处理完成，输出 32 条
+2026-06-08 17:12:19 - config - INFO - ------------------------------
+2026-06-08 17:12:19 - config - INFO - 预处理岗位数据
+2026-06-08 17:12:19 - config - INFO - 岗位预处理完成，输出 10 条
+2026-06-08 17:12:19 - config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-08 17:12:19 - config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-08 17:12:19 - config - INFO - ==================================================
+2026-06-08 17:12:19 - config - INFO - 预处理完成！
+2026-06-08 17:12:19 - config - INFO - 最终简历数: 32
+2026-06-08 17:12:19 - config - INFO - 最终岗位数: 10
+2026-06-08 17:15:45 - config - INFO - ==================================================
+2026-06-08 17:15:45 - config - INFO - 开始数据预处理流程
+2026-06-08 17:15:45 - config - INFO - ==================================================
+2026-06-08 17:15:45 - config - INFO - 开始加载原始数据
+2026-06-08 17:15:45 - config - INFO - 加载简历数据: 35 条
+2026-06-08 17:15:45 - config - INFO - 加载岗位数据: 10 条
+2026-06-08 17:15:45 - config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-08 17:15:45 - config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-08 17:15:45 - config - WARNING - 过滤 1 条: name 为空
+2026-06-08 17:15:45 - config - WARNING - 过滤 1 条: education 为空
+2026-06-08 17:15:45 - config - WARNING - 过滤 1 条: city 为空
+2026-06-08 17:15:45 - config - WARNING - 过滤 1 条: skills 为空
+2026-06-08 17:15:45 - config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-08 17:15:45 - config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-08 17:15:45 - config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-08 17:15:45 - config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-08 17:15:45 - config - INFO - 加载停用词 342 个
+2026-06-08 17:15:45 - config - INFO - 加载技能别名映射 68 条
+2026-06-08 17:15:45 - config - INFO - ------------------------------
+2026-06-08 17:15:45 - config - INFO - 预处理简历数据
+2026-06-08 17:15:48 - config - INFO - 简历预处理完成，输出 31 条
+2026-06-08 17:15:48 - config - INFO - ------------------------------
+2026-06-08 17:15:48 - config - INFO - 预处理岗位数据
+2026-06-08 17:15:48 - config - INFO - 岗位预处理完成，输出 10 条
+2026-06-08 17:15:48 - config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-08 17:15:48 - config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-08 17:15:48 - config - INFO - ==================================================
+2026-06-08 17:15:48 - config - INFO - 预处理完成！
+2026-06-08 17:15:48 - config - INFO - 最终简历数: 31
+2026-06-08 17:15:48 - config - INFO - 最终岗位数: 10
+2026-06-09 14:13:38 - config - INFO - ============================================================
+2026-06-09 14:13:38 - config - INFO - 开始相似度计算流程
+2026-06-09 14:13:38 - config - INFO - ============================================================
+2026-06-09 14:13:38 - config - INFO - 加载清洗后的数据...
+2026-06-09 14:13:38 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:13:38 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:13:38 - config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:13:38 - config - INFO - ==================================================
+2026-06-09 14:13:38 - config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:13:38 - config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:13:38 - config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:13:38 - config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:13:38 - config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:13:38 - config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:13:38 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:13:38 - config - INFO - 相似度归一化完成，分数范围: [0.00, 45.41]
+2026-06-09 14:13:38 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:13:38 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:13:38 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:13:38 - config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:13:38 - config - INFO - ==================================================
+2026-06-09 14:13:38 - config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:13:38 - config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:13:38 - config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:13:38 - config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:13:39 - config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:13:39 - config - INFO - 计算文档向量...
+2026-06-09 14:13:39 - config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:13:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:13:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:13:39 - config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:13:39 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:13:39 - config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:13:39 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:13:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:13:39 - config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:13:39 - config - INFO - ============================================================
+2026-06-09 14:13:39 - config - INFO - 相似度计算流程完成
+2026-06-09 14:13:39 - config - INFO - ============================================================
+2026-06-09 14:23:00 - config - INFO - ============================================================
+2026-06-09 14:23:00 - config - INFO - 开始相似度计算流程
+2026-06-09 14:23:00 - config - INFO - ============================================================
+2026-06-09 14:23:00 - config - INFO - 加载清洗后的数据...
+2026-06-09 14:23:00 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:23:00 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:23:00 - config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:00 - config - INFO - ==================================================
+2026-06-09 14:23:00 - config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:23:00 - config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:23:00 - config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:23:00 - config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:23:00 - config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:00 - config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:23:00 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:23:00 - config - INFO - 归一化完成: 原始范围 [0.0000, 0.4541] → 分数范围 [0.00, 100.00]
+2026-06-09 14:23:00 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:23:00 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:23:01 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:23:01 - config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:23:01 - config - INFO - ==================================================
+2026-06-09 14:23:01 - config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:23:01 - config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:23:01 - config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:23:01 - config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:23:01 - config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:23:01 - config - INFO - 计算文档向量...
+2026-06-09 14:23:01 - config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:01 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:23:01 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:23:01 - config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:23:01 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:23:01 - config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:23:01 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:23:01 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:23:01 - config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:23:01 - config - INFO - ============================================================
+2026-06-09 14:23:01 - config - INFO - 相似度计算流程完成
+2026-06-09 14:23:01 - config - INFO - ============================================================
+2026-06-09 14:23:39 - config - INFO - ============================================================
+2026-06-09 14:23:39 - config - INFO - 开始相似度计算流程
+2026-06-09 14:23:39 - config - INFO - ============================================================
+2026-06-09 14:23:39 - config - INFO - 加载清洗后的数据...
+2026-06-09 14:23:39 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:23:39 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:23:39 - config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:39 - config - INFO - ==================================================
+2026-06-09 14:23:39 - config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:23:39 - config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:23:39 - config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:23:39 - config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:23:39 - config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:39 - config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:23:39 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:23:39 - config - INFO - 归一化完成: 原始范围 [0.0000, 0.4541] → 分数范围 [0.00, 100.00]
+2026-06-09 14:23:39 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:23:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:23:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:23:39 - config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:23:39 - config - INFO - ==================================================
+2026-06-09 14:23:39 - config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:23:39 - config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:23:39 - config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:23:39 - config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:23:39 - config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:23:39 - config - INFO - 计算文档向量...
+2026-06-09 14:23:39 - config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:23:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:23:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:23:39 - config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:23:39 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:23:39 - config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:23:39 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:23:39 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:23:39 - config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:23:39 - config - INFO - ============================================================
+2026-06-09 14:23:39 - config - INFO - 相似度计算流程完成
+2026-06-09 14:23:39 - config - INFO - ============================================================
+2026-06-09 14:26:12 - config - INFO - ============================================================
+2026-06-09 14:26:12 - config - INFO - 开始相似度计算流程
+2026-06-09 14:26:12 - config - INFO - ============================================================
+2026-06-09 14:26:12 - config - INFO - 加载清洗后的数据...
+2026-06-09 14:26:12 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:26:12 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:26:12 - config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:26:12 - config - INFO - ==================================================
+2026-06-09 14:26:12 - config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:26:12 - config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:26:12 - config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:26:12 - config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:26:12 - config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:26:12 - config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:26:12 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:26:12 - config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 14:26:12 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:26:12 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:26:12 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:26:12 - config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:26:12 - config - INFO - ==================================================
+2026-06-09 14:26:12 - config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:26:12 - config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:26:12 - config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:26:12 - config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:26:12 - config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:26:12 - config - INFO - 计算文档向量...
+2026-06-09 14:26:12 - config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:26:12 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:26:12 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:26:12 - config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:26:12 - config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:26:12 - config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:26:12 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:26:12 - config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:26:12 - config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:26:12 - config - INFO - ============================================================
+2026-06-09 14:26:12 - config - INFO - 相似度计算流程完成
+2026-06-09 14:26:12 - config - INFO - ============================================================
+2026-06-09 14:30:20 - config - INFO - ============================================================
+2026-06-09 14:30:20 - config - INFO - 开始多维评分流程
+2026-06-09 14:30:20 - config - INFO - ============================================================
+2026-06-09 14:30:20 - config - INFO - 加载清洗后的数据...
+2026-06-09 14:30:20 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:30:20 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:30:20 - config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:30:20 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:30:20 - config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:30:20 - config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - ----------------------------------------
+2026-06-09 14:30:20 - config - INFO - 计算技能匹配分数...
+2026-06-09 14:30:20 - config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 计算学历匹配分数...
+2026-06-09 14:30:20 - config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 计算经验匹配分数...
+2026-06-09 14:30:20 - config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 计算城市匹配分数...
+2026-06-09 14:30:20 - config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 计算薪资匹配分数...
+2026-06-09 14:30:20 - config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 计算证书匹配分数...
+2026-06-09 14:30:20 - config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 14:30:20 - config - INFO - 合并所有维度评分...
+2026-06-09 14:30:20 - config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 14:30:20 - config - INFO - 计算综合匹配分数...
+2026-06-09 14:30:20 - config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 14:30:20 - config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 14:30:20 - config - INFO - ============================================================
+2026-06-09 14:30:20 - config - INFO - 多维评分完成！
+2026-06-09 14:30:20 - config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 14:30:20 - config - INFO - 记录数: 310
+2026-06-09 14:30:20 - config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 14:46:14 - src.config - ERROR - ❌ preprocess 执行失败，返回码: 1
+2026-06-09 14:50:12 - src.config - ERROR - ❌ preprocess 执行失败，返回码: 1
+2026-06-09 14:50:34 - src.config - INFO - ==================================================
+2026-06-09 14:50:34 - src.config - INFO - 开始数据预处理流程
+2026-06-09 14:50:34 - src.config - INFO - ==================================================
+2026-06-09 14:50:34 - src.config - INFO - 开始加载原始数据
+2026-06-09 14:50:34 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 14:50:34 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 14:50:34 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 14:50:34 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 14:50:34 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 14:50:34 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 14:50:34 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 14:50:34 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 14:50:34 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 14:50:34 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 14:50:34 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 14:50:34 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 14:50:34 - src.config - INFO - 加载停用词 342 个
+2026-06-09 14:50:34 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 14:50:34 - src.config - INFO - ------------------------------
+2026-06-09 14:50:34 - src.config - INFO - 预处理简历数据
+2026-06-09 14:50:36 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 14:50:36 - src.config - INFO - ------------------------------
+2026-06-09 14:50:36 - src.config - INFO - 预处理岗位数据
+2026-06-09 14:50:36 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 14:50:36 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 14:50:36 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 14:50:36 - src.config - INFO - ==================================================
+2026-06-09 14:50:36 - src.config - INFO - 预处理完成！
+2026-06-09 14:50:36 - src.config - INFO - 最终简历数: 31
+2026-06-09 14:50:36 - src.config - INFO - 最终岗位数: 10
+2026-06-09 14:50:36 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 14:50:38 - src.config - ERROR - ❌ similarity 执行失败，返回码: 1
+2026-06-09 14:52:12 - src.config - INFO - ==================================================
+2026-06-09 14:52:12 - src.config - INFO - 开始数据预处理流程
+2026-06-09 14:52:12 - src.config - INFO - ==================================================
+2026-06-09 14:52:12 - src.config - INFO - 开始加载原始数据
+2026-06-09 14:52:12 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 14:52:12 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 14:52:12 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 14:52:12 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 14:52:12 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 14:52:12 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 14:52:12 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 14:52:12 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 14:52:12 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 14:52:12 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 14:52:12 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 14:52:12 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 14:52:12 - src.config - INFO - 加载停用词 342 个
+2026-06-09 14:52:12 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 14:52:12 - src.config - INFO - ------------------------------
+2026-06-09 14:52:12 - src.config - INFO - 预处理简历数据
+2026-06-09 14:52:14 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 14:52:14 - src.config - INFO - ------------------------------
+2026-06-09 14:52:14 - src.config - INFO - 预处理岗位数据
+2026-06-09 14:52:14 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 14:52:14 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 14:52:14 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 14:52:14 - src.config - INFO - ==================================================
+2026-06-09 14:52:14 - src.config - INFO - 预处理完成！
+2026-06-09 14:52:14 - src.config - INFO - 最终简历数: 31
+2026-06-09 14:52:14 - src.config - INFO - 最终岗位数: 10
+2026-06-09 14:52:14 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 14:52:16 - src.config - ERROR - ❌ similarity 执行失败，返回码: 1
+2026-06-09 14:53:08 - src.config - INFO - ==================================================
+2026-06-09 14:53:08 - src.config - INFO - 开始数据预处理流程
+2026-06-09 14:53:08 - src.config - INFO - ==================================================
+2026-06-09 14:53:08 - src.config - INFO - 开始加载原始数据
+2026-06-09 14:53:08 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 14:53:08 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 14:53:08 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 14:53:08 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 14:53:08 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 14:53:08 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 14:53:08 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 14:53:08 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 14:53:08 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 14:53:08 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 14:53:08 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 14:53:08 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 14:53:08 - src.config - INFO - 加载停用词 342 个
+2026-06-09 14:53:08 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 14:53:08 - src.config - INFO - ------------------------------
+2026-06-09 14:53:08 - src.config - INFO - 预处理简历数据
+2026-06-09 14:53:08 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 14:53:08 - src.config - INFO - ------------------------------
+2026-06-09 14:53:08 - src.config - INFO - 预处理岗位数据
+2026-06-09 14:53:08 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 14:53:08 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 14:53:08 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 14:53:08 - src.config - INFO - ==================================================
+2026-06-09 14:53:08 - src.config - INFO - 预处理完成！
+2026-06-09 14:53:08 - src.config - INFO - 最终简历数: 31
+2026-06-09 14:53:08 - src.config - INFO - 最终岗位数: 10
+2026-06-09 14:53:08 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 14:53:11 - src.config - INFO - ============================================================
+2026-06-09 14:53:11 - src.config - INFO - 开始相似度计算流程
+2026-06-09 14:53:11 - src.config - INFO - ============================================================
+2026-06-09 14:53:11 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:53:11 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:53:11 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:53:11 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:11 - src.config - INFO - ==================================================
+2026-06-09 14:53:11 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:53:11 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:53:11 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:53:11 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:53:11 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:11 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:53:11 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:53:11 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 14:53:11 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:53:11 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:53:11 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:53:11 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:53:11 - src.config - INFO - ==================================================
+2026-06-09 14:53:11 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:53:11 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:53:11 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:53:11 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:53:11 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:53:11 - src.config - INFO - 计算文档向量...
+2026-06-09 14:53:11 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:11 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:53:11 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:53:11 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:53:11 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:53:11 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:53:11 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:53:11 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:53:11 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:53:11 - src.config - INFO - ============================================================
+2026-06-09 14:53:11 - src.config - INFO - 相似度计算流程完成
+2026-06-09 14:53:11 - src.config - INFO - ============================================================
+2026-06-09 14:53:11 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 14:53:12 - src.config - INFO - ============================================================
+2026-06-09 14:53:12 - src.config - INFO - 开始多维评分流程
+2026-06-09 14:53:12 - src.config - INFO - ============================================================
+2026-06-09 14:53:12 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:53:12 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:53:12 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:53:12 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:12 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:53:12 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:53:12 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - ----------------------------------------
+2026-06-09 14:53:12 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 14:53:12 - src.config - INFO - 合并所有维度评分...
+2026-06-09 14:53:12 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 14:53:12 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 14:53:12 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 14:53:12 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 14:53:12 - src.config - INFO - ============================================================
+2026-06-09 14:53:12 - src.config - INFO - 多维评分完成！
+2026-06-09 14:53:12 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 14:53:12 - src.config - INFO - 记录数: 310
+2026-06-09 14:53:12 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 14:53:12 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 14:53:12 - src.config - ERROR - ❌ matcher 执行失败，返回码: 1
+2026-06-09 14:53:55 - src.config - INFO - ==================================================
+2026-06-09 14:53:55 - src.config - INFO - 开始数据预处理流程
+2026-06-09 14:53:55 - src.config - INFO - ==================================================
+2026-06-09 14:53:55 - src.config - INFO - 开始加载原始数据
+2026-06-09 14:53:55 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 14:53:55 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 14:53:55 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 14:53:55 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 14:53:55 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 14:53:55 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 14:53:55 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 14:53:55 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 14:53:55 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 14:53:55 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 14:53:55 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 14:53:55 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 14:53:55 - src.config - INFO - 加载停用词 342 个
+2026-06-09 14:53:55 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 14:53:55 - src.config - INFO - ------------------------------
+2026-06-09 14:53:55 - src.config - INFO - 预处理简历数据
+2026-06-09 14:53:56 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 14:53:56 - src.config - INFO - ------------------------------
+2026-06-09 14:53:56 - src.config - INFO - 预处理岗位数据
+2026-06-09 14:53:56 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 14:53:56 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 14:53:56 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 14:53:56 - src.config - INFO - ==================================================
+2026-06-09 14:53:56 - src.config - INFO - 预处理完成！
+2026-06-09 14:53:56 - src.config - INFO - 最终简历数: 31
+2026-06-09 14:53:56 - src.config - INFO - 最终岗位数: 10
+2026-06-09 14:53:56 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 14:53:58 - src.config - INFO - ============================================================
+2026-06-09 14:53:58 - src.config - INFO - 开始相似度计算流程
+2026-06-09 14:53:58 - src.config - INFO - ============================================================
+2026-06-09 14:53:58 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:53:58 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:53:58 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:53:58 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:58 - src.config - INFO - ==================================================
+2026-06-09 14:53:58 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:53:58 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:53:58 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:53:58 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:53:58 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:58 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:53:58 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:53:58 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 14:53:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:53:58 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:53:58 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:53:58 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:53:58 - src.config - INFO - ==================================================
+2026-06-09 14:53:58 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:53:58 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:53:58 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:53:58 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:53:58 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:53:58 - src.config - INFO - 计算文档向量...
+2026-06-09 14:53:58 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:58 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:53:58 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:53:58 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:53:58 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:53:58 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:53:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:53:58 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:53:58 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:53:58 - src.config - INFO - ============================================================
+2026-06-09 14:53:58 - src.config - INFO - 相似度计算流程完成
+2026-06-09 14:53:58 - src.config - INFO - ============================================================
+2026-06-09 14:53:58 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 14:53:59 - src.config - INFO - ============================================================
+2026-06-09 14:53:59 - src.config - INFO - 开始多维评分流程
+2026-06-09 14:53:59 - src.config - INFO - ============================================================
+2026-06-09 14:53:59 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:53:59 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:53:59 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:53:59 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:53:59 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:53:59 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:53:59 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - ----------------------------------------
+2026-06-09 14:53:59 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 14:53:59 - src.config - INFO - 合并所有维度评分...
+2026-06-09 14:53:59 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 14:53:59 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 14:53:59 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 14:53:59 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 14:53:59 - src.config - INFO - ============================================================
+2026-06-09 14:53:59 - src.config - INFO - 多维评分完成！
+2026-06-09 14:53:59 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 14:53:59 - src.config - INFO - 记录数: 310
+2026-06-09 14:53:59 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 14:53:59 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 14:54:00 - src.config - ERROR - ❌ matcher 执行失败，返回码: 1
+2026-06-09 14:54:33 - src.config - INFO - ==================================================
+2026-06-09 14:54:33 - src.config - INFO - 开始数据预处理流程
+2026-06-09 14:54:33 - src.config - INFO - ==================================================
+2026-06-09 14:54:33 - src.config - INFO - 开始加载原始数据
+2026-06-09 14:54:33 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 14:54:33 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 14:54:33 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 14:54:33 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 14:54:33 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 14:54:33 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 14:54:33 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 14:54:33 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 14:54:33 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 14:54:33 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 14:54:33 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 14:54:33 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 14:54:33 - src.config - INFO - 加载停用词 342 个
+2026-06-09 14:54:33 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 14:54:33 - src.config - INFO - ------------------------------
+2026-06-09 14:54:33 - src.config - INFO - 预处理简历数据
+2026-06-09 14:54:34 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 14:54:34 - src.config - INFO - ------------------------------
+2026-06-09 14:54:34 - src.config - INFO - 预处理岗位数据
+2026-06-09 14:54:34 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 14:54:34 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 14:54:34 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 14:54:34 - src.config - INFO - ==================================================
+2026-06-09 14:54:34 - src.config - INFO - 预处理完成！
+2026-06-09 14:54:34 - src.config - INFO - 最终简历数: 31
+2026-06-09 14:54:34 - src.config - INFO - 最终岗位数: 10
+2026-06-09 14:54:34 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 14:54:36 - src.config - INFO - ============================================================
+2026-06-09 14:54:36 - src.config - INFO - 开始相似度计算流程
+2026-06-09 14:54:36 - src.config - INFO - ============================================================
+2026-06-09 14:54:36 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:54:36 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:54:36 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:54:36 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:54:36 - src.config - INFO - ==================================================
+2026-06-09 14:54:36 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 14:54:36 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 14:54:36 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 14:54:36 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 14:54:36 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 14:54:36 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 14:54:36 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:54:36 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 14:54:36 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:54:36 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 14:54:36 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 14:54:36 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 14:54:36 - src.config - INFO - ==================================================
+2026-06-09 14:54:36 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 14:54:36 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 14:54:36 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 14:54:36 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 14:54:36 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 14:54:36 - src.config - INFO - 计算文档向量...
+2026-06-09 14:54:36 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:54:36 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 14:54:36 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 14:54:36 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 14:54:36 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 14:54:36 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 14:54:36 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:54:36 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 14:54:36 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 14:54:36 - src.config - INFO - ============================================================
+2026-06-09 14:54:36 - src.config - INFO - 相似度计算流程完成
+2026-06-09 14:54:36 - src.config - INFO - ============================================================
+2026-06-09 14:54:36 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 14:54:37 - src.config - INFO - ============================================================
+2026-06-09 14:54:37 - src.config - INFO - 开始多维评分流程
+2026-06-09 14:54:37 - src.config - INFO - ============================================================
+2026-06-09 14:54:37 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:54:37 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 14:54:37 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - ----------------------------------------
+2026-06-09 14:54:37 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 14:54:37 - src.config - INFO - 合并所有维度评分...
+2026-06-09 14:54:37 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 14:54:37 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 14:54:37 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 14:54:37 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 14:54:37 - src.config - INFO - ============================================================
+2026-06-09 14:54:37 - src.config - INFO - 多维评分完成！
+2026-06-09 14:54:37 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 14:54:37 - src.config - INFO - 记录数: 310
+2026-06-09 14:54:37 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 14:54:37 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 14:54:37 - src.config - INFO - ============================================================
+2026-06-09 14:54:37 - src.config - INFO - 开始智能匹配流程
+2026-06-09 14:54:37 - src.config - INFO - ============================================================
+2026-06-09 14:54:37 - src.config - INFO - 加载数据...
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 14:54:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 14:54:37 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 14:54:37 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 14:54:37 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 14:54:37 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 14:54:37 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 14:54:37 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 14:54:37 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 14:54:38 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 14:54:38 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 14:54:38 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 14:54:38 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 14:54:38 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 14:54:38 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 14:54:38 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 14:54:38 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 14:54:38 - src.config - INFO - ============================================================
+2026-06-09 14:54:38 - src.config - INFO - 智能匹配完成！
+2026-06-09 14:54:38 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 14:54:38 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 14:54:38 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 14:54:38 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 14:54:38 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 15:25:38 - src.config - INFO - ==================================================
+2026-06-09 15:25:38 - src.config - INFO - 开始数据预处理流程
+2026-06-09 15:25:38 - src.config - INFO - ==================================================
+2026-06-09 15:25:38 - src.config - INFO - 开始加载原始数据
+2026-06-09 15:25:38 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 15:25:38 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 15:25:38 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 15:25:38 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 15:25:38 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 15:25:38 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 15:25:38 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 15:25:38 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 15:25:39 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 15:25:39 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 15:25:39 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 15:25:39 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 15:25:39 - src.config - INFO - 加载停用词 342 个
+2026-06-09 15:25:39 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 15:25:39 - src.config - INFO - ------------------------------
+2026-06-09 15:25:39 - src.config - INFO - 预处理简历数据
+2026-06-09 15:25:41 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 15:25:41 - src.config - INFO - ------------------------------
+2026-06-09 15:25:41 - src.config - INFO - 预处理岗位数据
+2026-06-09 15:25:41 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 15:25:41 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 15:25:41 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 15:25:41 - src.config - INFO - ==================================================
+2026-06-09 15:25:41 - src.config - INFO - 预处理完成！
+2026-06-09 15:25:41 - src.config - INFO - 最终简历数: 31
+2026-06-09 15:25:41 - src.config - INFO - 最终岗位数: 10
+2026-06-09 15:25:41 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 15:25:46 - src.config - INFO - ============================================================
+2026-06-09 15:25:46 - src.config - INFO - 开始相似度计算流程
+2026-06-09 15:25:46 - src.config - INFO - ============================================================
+2026-06-09 15:25:46 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:25:46 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:25:46 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:25:46 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:25:46 - src.config - INFO - ==================================================
+2026-06-09 15:25:46 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 15:25:46 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 15:25:46 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 15:25:46 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 15:25:46 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 15:25:46 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 15:25:46 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:25:46 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 15:25:46 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:25:46 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 15:25:46 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 15:25:46 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 15:25:46 - src.config - INFO - ==================================================
+2026-06-09 15:25:46 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 15:25:46 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 15:25:46 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 15:25:46 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 15:25:46 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 15:25:46 - src.config - INFO - 计算文档向量...
+2026-06-09 15:25:46 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:25:46 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 15:25:46 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 15:25:46 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 15:25:46 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:25:46 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 15:25:46 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:25:46 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 15:25:46 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 15:25:46 - src.config - INFO - ============================================================
+2026-06-09 15:25:46 - src.config - INFO - 相似度计算流程完成
+2026-06-09 15:25:46 - src.config - INFO - ============================================================
+2026-06-09 15:25:46 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 15:25:47 - src.config - INFO - ============================================================
+2026-06-09 15:25:47 - src.config - INFO - 开始多维评分流程
+2026-06-09 15:25:47 - src.config - INFO - ============================================================
+2026-06-09 15:25:47 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:25:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:25:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:25:47 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:25:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:25:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:25:47 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - ----------------------------------------
+2026-06-09 15:25:47 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 15:25:47 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 15:25:47 - src.config - INFO - 合并所有维度评分...
+2026-06-09 15:25:47 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 15:25:47 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 15:25:48 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 15:25:48 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:25:48 - src.config - INFO - ============================================================
+2026-06-09 15:25:48 - src.config - INFO - 多维评分完成！
+2026-06-09 15:25:48 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 15:25:48 - src.config - INFO - 记录数: 310
+2026-06-09 15:25:48 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 15:25:48 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 15:25:49 - src.config - INFO - ============================================================
+2026-06-09 15:25:49 - src.config - INFO - 开始智能匹配流程
+2026-06-09 15:25:49 - src.config - INFO - ============================================================
+2026-06-09 15:25:49 - src.config - INFO - 加载数据...
+2026-06-09 15:25:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:25:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:25:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:25:49 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 15:25:49 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 15:25:49 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 15:25:49 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 15:25:49 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 15:25:49 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 15:25:49 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 15:25:49 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 15:25:49 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 15:25:49 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 15:25:49 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 15:25:49 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 15:25:49 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:25:49 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:25:49 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 15:25:49 - src.config - INFO - ============================================================
+2026-06-09 15:25:49 - src.config - INFO - 智能匹配完成！
+2026-06-09 15:25:49 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 15:25:49 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 15:25:49 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 15:25:49 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 15:25:50 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 15:26:38 - src.config - INFO - ==================================================
+2026-06-09 15:26:38 - src.config - INFO - 开始数据预处理流程
+2026-06-09 15:26:38 - src.config - INFO - ==================================================
+2026-06-09 15:26:38 - src.config - INFO - 开始加载原始数据
+2026-06-09 15:26:38 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 15:26:38 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 15:26:38 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 15:26:38 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 15:26:38 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 15:26:38 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 15:26:38 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 15:26:38 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 15:26:38 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 15:26:38 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 15:26:38 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 15:26:38 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 15:26:38 - src.config - INFO - 加载停用词 342 个
+2026-06-09 15:26:38 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 15:26:38 - src.config - INFO - ------------------------------
+2026-06-09 15:26:38 - src.config - INFO - 预处理简历数据
+2026-06-09 15:26:39 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 15:26:39 - src.config - INFO - ------------------------------
+2026-06-09 15:26:39 - src.config - INFO - 预处理岗位数据
+2026-06-09 15:26:39 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 15:26:39 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 15:26:39 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 15:26:39 - src.config - INFO - ==================================================
+2026-06-09 15:26:39 - src.config - INFO - 预处理完成！
+2026-06-09 15:26:39 - src.config - INFO - 最终简历数: 31
+2026-06-09 15:26:39 - src.config - INFO - 最终岗位数: 10
+2026-06-09 15:26:39 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 15:26:42 - src.config - INFO - ============================================================
+2026-06-09 15:26:42 - src.config - INFO - 开始相似度计算流程
+2026-06-09 15:26:42 - src.config - INFO - ============================================================
+2026-06-09 15:26:42 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:26:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:26:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:26:42 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:26:42 - src.config - INFO - ==================================================
+2026-06-09 15:26:42 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 15:26:42 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 15:26:42 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 15:26:42 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 15:26:42 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 15:26:42 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 15:26:42 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:26:42 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 15:26:42 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:26:42 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 15:26:42 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 15:26:42 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 15:26:42 - src.config - INFO - ==================================================
+2026-06-09 15:26:42 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 15:26:42 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 15:26:42 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 15:26:42 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 15:26:42 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 15:26:42 - src.config - INFO - 计算文档向量...
+2026-06-09 15:26:42 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:26:42 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 15:26:42 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 15:26:42 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 15:26:42 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:26:42 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 15:26:42 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:26:42 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 15:26:42 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 15:26:42 - src.config - INFO - ============================================================
+2026-06-09 15:26:42 - src.config - INFO - 相似度计算流程完成
+2026-06-09 15:26:42 - src.config - INFO - ============================================================
+2026-06-09 15:26:42 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 15:26:44 - src.config - INFO - ============================================================
+2026-06-09 15:26:44 - src.config - INFO - 开始多维评分流程
+2026-06-09 15:26:44 - src.config - INFO - ============================================================
+2026-06-09 15:26:44 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:26:44 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:26:44 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:26:44 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:26:44 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:26:44 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:26:44 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - ----------------------------------------
+2026-06-09 15:26:44 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 15:26:44 - src.config - INFO - 合并所有维度评分...
+2026-06-09 15:26:44 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 15:26:44 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 15:26:44 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 15:26:44 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:26:44 - src.config - INFO - ============================================================
+2026-06-09 15:26:44 - src.config - INFO - 多维评分完成！
+2026-06-09 15:26:44 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 15:26:44 - src.config - INFO - 记录数: 310
+2026-06-09 15:26:44 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 15:26:44 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 15:26:45 - src.config - INFO - ============================================================
+2026-06-09 15:26:45 - src.config - INFO - 开始智能匹配流程
+2026-06-09 15:26:45 - src.config - INFO - ============================================================
+2026-06-09 15:26:45 - src.config - INFO - 加载数据...
+2026-06-09 15:26:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:26:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:26:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:26:45 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 15:26:45 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 15:26:45 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 15:26:45 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 15:26:45 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 15:26:45 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 15:26:45 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 15:26:45 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 15:26:45 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 15:26:45 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 15:26:45 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 15:26:45 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 15:26:45 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:26:45 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:26:45 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 15:26:45 - src.config - INFO - ============================================================
+2026-06-09 15:26:45 - src.config - INFO - 智能匹配完成！
+2026-06-09 15:26:45 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 15:26:45 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 15:26:45 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 15:26:45 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 15:26:45 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 15:42:21 - src.config - INFO - ==================================================
+2026-06-09 15:42:21 - src.config - INFO - 开始数据预处理流程
+2026-06-09 15:42:21 - src.config - INFO - ==================================================
+2026-06-09 15:42:21 - src.config - INFO - 开始加载原始数据
+2026-06-09 15:42:21 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 15:42:21 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 15:42:21 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 15:42:21 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 15:42:21 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 15:42:21 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 15:42:21 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 15:42:21 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 15:42:21 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 15:42:21 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 15:42:21 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 15:42:21 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 15:42:21 - src.config - INFO - 加载停用词 342 个
+2026-06-09 15:42:21 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 15:42:21 - src.config - INFO - ------------------------------
+2026-06-09 15:42:21 - src.config - INFO - 预处理简历数据
+2026-06-09 15:42:22 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 15:42:22 - src.config - INFO - ------------------------------
+2026-06-09 15:42:22 - src.config - INFO - 预处理岗位数据
+2026-06-09 15:42:22 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 15:42:22 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 15:42:22 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 15:42:22 - src.config - INFO - ==================================================
+2026-06-09 15:42:22 - src.config - INFO - 预处理完成！
+2026-06-09 15:42:22 - src.config - INFO - 最终简历数: 31
+2026-06-09 15:42:22 - src.config - INFO - 最终岗位数: 10
+2026-06-09 15:42:22 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 15:42:26 - src.config - INFO - ============================================================
+2026-06-09 15:42:26 - src.config - INFO - 开始相似度计算流程
+2026-06-09 15:42:26 - src.config - INFO - ============================================================
+2026-06-09 15:42:26 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:42:26 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:42:26 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:42:26 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:42:26 - src.config - INFO - ==================================================
+2026-06-09 15:42:26 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 15:42:26 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 15:42:26 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 15:42:26 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 15:42:26 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 15:42:26 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 15:42:26 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:42:26 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 15:42:26 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:42:26 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 15:42:26 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 15:42:26 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 15:42:26 - src.config - INFO - ==================================================
+2026-06-09 15:42:26 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 15:42:26 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 15:42:26 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 15:42:26 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 15:42:26 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 15:42:26 - src.config - INFO - 计算文档向量...
+2026-06-09 15:42:26 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:42:26 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 15:42:26 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 15:42:26 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 15:42:26 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:42:26 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 15:42:26 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:42:26 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 15:42:26 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 15:42:26 - src.config - INFO - ============================================================
+2026-06-09 15:42:26 - src.config - INFO - 相似度计算流程完成
+2026-06-09 15:42:26 - src.config - INFO - ============================================================
+2026-06-09 15:42:26 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 15:42:27 - src.config - INFO - ============================================================
+2026-06-09 15:42:27 - src.config - INFO - 开始多维评分流程
+2026-06-09 15:42:27 - src.config - INFO - ============================================================
+2026-06-09 15:42:27 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:42:27 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:42:27 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:42:27 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:42:27 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:42:27 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:42:27 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - ----------------------------------------
+2026-06-09 15:42:27 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 15:42:27 - src.config - INFO - 合并所有维度评分...
+2026-06-09 15:42:27 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 15:42:27 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 15:42:27 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 15:42:27 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:42:27 - src.config - INFO - ============================================================
+2026-06-09 15:42:27 - src.config - INFO - 多维评分完成！
+2026-06-09 15:42:27 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 15:42:27 - src.config - INFO - 记录数: 310
+2026-06-09 15:42:27 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 15:42:27 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 15:42:28 - src.config - INFO - ============================================================
+2026-06-09 15:42:28 - src.config - INFO - 开始智能匹配流程
+2026-06-09 15:42:28 - src.config - INFO - ============================================================
+2026-06-09 15:42:28 - src.config - INFO - 加载数据...
+2026-06-09 15:42:28 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:42:28 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:42:28 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:42:28 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 15:42:28 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 15:42:28 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 15:42:28 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 15:42:28 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 15:42:28 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 15:42:28 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 15:42:29 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 15:42:29 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 15:42:29 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 15:42:29 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 15:42:29 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 15:42:29 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:42:29 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:42:29 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 15:42:29 - src.config - INFO - ============================================================
+2026-06-09 15:42:29 - src.config - INFO - 智能匹配完成！
+2026-06-09 15:42:29 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 15:42:29 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 15:42:29 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 15:42:29 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 15:42:29 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 15:43:31 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:43:31 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:43:31 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:43:31 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:48:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:48:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:48:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:48:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:52:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:52:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:52:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:52:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:54:48 - src.config - INFO - ==================================================
+2026-06-09 15:54:48 - src.config - INFO - 开始数据预处理流程
+2026-06-09 15:54:48 - src.config - INFO - ==================================================
+2026-06-09 15:54:48 - src.config - INFO - 开始加载原始数据
+2026-06-09 15:54:48 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 15:54:48 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 15:54:48 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 15:54:48 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 15:54:48 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 15:54:48 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 15:54:48 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 15:54:48 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 15:54:48 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 15:54:48 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 15:54:48 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 15:54:48 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 15:54:48 - src.config - INFO - 加载停用词 342 个
+2026-06-09 15:54:48 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 15:54:48 - src.config - INFO - ------------------------------
+2026-06-09 15:54:48 - src.config - INFO - 预处理简历数据
+2026-06-09 15:54:49 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 15:54:49 - src.config - INFO - ------------------------------
+2026-06-09 15:54:49 - src.config - INFO - 预处理岗位数据
+2026-06-09 15:54:49 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 15:54:49 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 15:54:49 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 15:54:49 - src.config - INFO - ==================================================
+2026-06-09 15:54:49 - src.config - INFO - 预处理完成！
+2026-06-09 15:54:49 - src.config - INFO - 最终简历数: 31
+2026-06-09 15:54:49 - src.config - INFO - 最终岗位数: 10
+2026-06-09 15:54:49 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 15:54:54 - src.config - INFO - ============================================================
+2026-06-09 15:54:54 - src.config - INFO - 开始相似度计算流程
+2026-06-09 15:54:54 - src.config - INFO - ============================================================
+2026-06-09 15:54:54 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:54:54 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:54:54 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:54:54 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:54:54 - src.config - INFO - ==================================================
+2026-06-09 15:54:54 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 15:54:54 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 15:54:54 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 15:54:54 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 15:54:54 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 15:54:54 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 15:54:54 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:54:54 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 15:54:54 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:54:54 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 15:54:54 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 15:54:54 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 15:54:54 - src.config - INFO - ==================================================
+2026-06-09 15:54:54 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 15:54:54 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 15:54:54 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 15:54:54 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 15:54:54 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 15:54:54 - src.config - INFO - 计算文档向量...
+2026-06-09 15:54:54 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:54:54 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 15:54:54 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 15:54:54 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 15:54:54 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:54:54 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 15:54:54 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:54:54 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 15:54:54 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 15:54:54 - src.config - INFO - ============================================================
+2026-06-09 15:54:54 - src.config - INFO - 相似度计算流程完成
+2026-06-09 15:54:54 - src.config - INFO - ============================================================
+2026-06-09 15:54:54 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 15:54:56 - src.config - INFO - ============================================================
+2026-06-09 15:54:56 - src.config - INFO - 开始多维评分流程
+2026-06-09 15:54:56 - src.config - INFO - ============================================================
+2026-06-09 15:54:56 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:54:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:54:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:54:56 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:54:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:54:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:54:56 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - ----------------------------------------
+2026-06-09 15:54:56 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 15:54:56 - src.config - INFO - 合并所有维度评分...
+2026-06-09 15:54:56 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 15:54:56 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 15:54:56 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 15:54:56 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:54:56 - src.config - INFO - ============================================================
+2026-06-09 15:54:56 - src.config - INFO - 多维评分完成！
+2026-06-09 15:54:56 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 15:54:56 - src.config - INFO - 记录数: 310
+2026-06-09 15:54:56 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 15:54:56 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 15:54:57 - src.config - INFO - ============================================================
+2026-06-09 15:54:57 - src.config - INFO - 开始智能匹配流程
+2026-06-09 15:54:57 - src.config - INFO - ============================================================
+2026-06-09 15:54:57 - src.config - INFO - 加载数据...
+2026-06-09 15:54:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:54:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:54:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:54:57 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 15:54:57 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 15:54:57 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 15:54:57 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 15:54:57 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 15:54:57 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 15:54:57 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 15:54:57 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 15:54:58 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 15:54:58 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 15:54:58 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 15:54:58 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 15:54:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:54:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:54:58 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 15:54:58 - src.config - INFO - ============================================================
+2026-06-09 15:54:58 - src.config - INFO - 智能匹配完成！
+2026-06-09 15:54:58 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 15:54:58 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 15:54:58 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 15:54:58 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 15:54:58 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 15:57:43 - src.config - INFO - ==================================================
+2026-06-09 15:57:43 - src.config - INFO - 开始数据预处理流程
+2026-06-09 15:57:43 - src.config - INFO - ==================================================
+2026-06-09 15:57:43 - src.config - INFO - 开始加载原始数据
+2026-06-09 15:57:43 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 15:57:43 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 15:57:43 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 15:57:43 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 15:57:43 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 15:57:43 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 15:57:43 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 15:57:43 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 15:57:43 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 15:57:43 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 15:57:43 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 15:57:43 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 15:57:43 - src.config - INFO - 加载停用词 342 个
+2026-06-09 15:57:43 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 15:57:43 - src.config - INFO - ------------------------------
+2026-06-09 15:57:43 - src.config - INFO - 预处理简历数据
+2026-06-09 15:57:44 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 15:57:44 - src.config - INFO - ------------------------------
+2026-06-09 15:57:44 - src.config - INFO - 预处理岗位数据
+2026-06-09 15:57:44 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 15:57:44 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 15:57:44 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 15:57:44 - src.config - INFO - ==================================================
+2026-06-09 15:57:44 - src.config - INFO - 预处理完成！
+2026-06-09 15:57:44 - src.config - INFO - 最终简历数: 31
+2026-06-09 15:57:44 - src.config - INFO - 最终岗位数: 10
+2026-06-09 15:57:44 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 15:57:47 - src.config - INFO - ============================================================
+2026-06-09 15:57:47 - src.config - INFO - 开始相似度计算流程
+2026-06-09 15:57:47 - src.config - INFO - ============================================================
+2026-06-09 15:57:47 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:57:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:57:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:57:47 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:57:47 - src.config - INFO - ==================================================
+2026-06-09 15:57:47 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 15:57:47 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 15:57:47 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 15:57:47 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 15:57:47 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 15:57:47 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 15:57:47 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:57:47 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 15:57:47 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:57:47 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 15:57:47 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 15:57:47 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 15:57:47 - src.config - INFO - ==================================================
+2026-06-09 15:57:47 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 15:57:47 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 15:57:47 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 15:57:47 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 15:57:47 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 15:57:47 - src.config - INFO - 计算文档向量...
+2026-06-09 15:57:47 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:57:47 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 15:57:47 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 15:57:47 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 15:57:47 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 15:57:47 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 15:57:47 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:57:47 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 15:57:47 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 15:57:47 - src.config - INFO - ============================================================
+2026-06-09 15:57:47 - src.config - INFO - 相似度计算流程完成
+2026-06-09 15:57:47 - src.config - INFO - ============================================================
+2026-06-09 15:57:47 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 15:57:49 - src.config - INFO - ============================================================
+2026-06-09 15:57:49 - src.config - INFO - 开始多维评分流程
+2026-06-09 15:57:49 - src.config - INFO - ============================================================
+2026-06-09 15:57:49 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 15:57:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:57:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:57:49 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 15:57:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 15:57:49 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 15:57:49 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - ----------------------------------------
+2026-06-09 15:57:49 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 15:57:49 - src.config - INFO - 合并所有维度评分...
+2026-06-09 15:57:49 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 15:57:49 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 15:57:49 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 15:57:49 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:57:49 - src.config - INFO - ============================================================
+2026-06-09 15:57:49 - src.config - INFO - 多维评分完成！
+2026-06-09 15:57:49 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 15:57:49 - src.config - INFO - 记录数: 310
+2026-06-09 15:57:49 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 15:57:49 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 15:57:50 - src.config - INFO - ============================================================
+2026-06-09 15:57:50 - src.config - INFO - 开始智能匹配流程
+2026-06-09 15:57:50 - src.config - INFO - ============================================================
+2026-06-09 15:57:50 - src.config - INFO - 加载数据...
+2026-06-09 15:57:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 15:57:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 15:57:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 15:57:50 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 15:57:50 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 15:57:50 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 15:57:50 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 15:57:50 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 15:57:50 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 15:57:50 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 15:57:51 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 15:57:51 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 15:57:51 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 15:57:51 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 15:57:51 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 15:57:51 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 15:57:51 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 15:57:51 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 15:57:51 - src.config - INFO - ============================================================
+2026-06-09 15:57:51 - src.config - INFO - 智能匹配完成！
+2026-06-09 15:57:51 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 15:57:51 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 15:57:51 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 15:57:51 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 15:57:51 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 16:05:50 - src.config - INFO - ==================================================
+2026-06-09 16:05:50 - src.config - INFO - 开始数据预处理流程
+2026-06-09 16:05:50 - src.config - INFO - ==================================================
+2026-06-09 16:05:50 - src.config - INFO - 开始加载原始数据
+2026-06-09 16:05:50 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 16:05:50 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 16:05:50 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 16:05:50 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 16:05:50 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 16:05:50 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 16:05:50 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 16:05:50 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 16:05:50 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 16:05:50 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 16:05:50 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 16:05:50 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 16:05:50 - src.config - INFO - 加载停用词 342 个
+2026-06-09 16:05:50 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 16:05:50 - src.config - INFO - ------------------------------
+2026-06-09 16:05:50 - src.config - INFO - 预处理简历数据
+2026-06-09 16:05:51 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 16:05:51 - src.config - INFO - ------------------------------
+2026-06-09 16:05:51 - src.config - INFO - 预处理岗位数据
+2026-06-09 16:05:51 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 16:05:51 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 16:05:51 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 16:05:51 - src.config - INFO - ==================================================
+2026-06-09 16:05:51 - src.config - INFO - 预处理完成！
+2026-06-09 16:05:51 - src.config - INFO - 最终简历数: 31
+2026-06-09 16:05:51 - src.config - INFO - 最终岗位数: 10
+2026-06-09 16:05:51 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 16:05:55 - src.config - INFO - ============================================================
+2026-06-09 16:05:55 - src.config - INFO - 开始相似度计算流程
+2026-06-09 16:05:55 - src.config - INFO - ============================================================
+2026-06-09 16:05:55 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 16:05:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:05:55 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:05:55 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:05:55 - src.config - INFO - ==================================================
+2026-06-09 16:05:55 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 16:05:55 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 16:05:55 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 16:05:55 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 16:05:55 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 16:05:55 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 16:05:55 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 16:05:55 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 16:05:55 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 16:05:55 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 16:05:55 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 16:05:55 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 16:05:55 - src.config - INFO - ==================================================
+2026-06-09 16:05:55 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 16:05:55 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 16:05:55 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 16:05:55 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 16:05:55 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 16:05:55 - src.config - INFO - 计算文档向量...
+2026-06-09 16:05:55 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:05:55 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 16:05:55 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 16:05:55 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 16:05:55 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 16:05:55 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 16:05:55 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 16:05:55 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 16:05:55 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 16:05:55 - src.config - INFO - ============================================================
+2026-06-09 16:05:55 - src.config - INFO - 相似度计算流程完成
+2026-06-09 16:05:55 - src.config - INFO - ============================================================
+2026-06-09 16:05:55 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 16:05:56 - src.config - INFO - ============================================================
+2026-06-09 16:05:56 - src.config - INFO - 开始多维评分流程
+2026-06-09 16:05:56 - src.config - INFO - ============================================================
+2026-06-09 16:05:56 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 16:05:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:05:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:05:56 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:05:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 16:05:56 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 16:05:56 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - ----------------------------------------
+2026-06-09 16:05:56 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 16:05:56 - src.config - INFO - 合并所有维度评分...
+2026-06-09 16:05:56 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 16:05:56 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 16:05:56 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 16:05:56 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 16:05:56 - src.config - INFO - ============================================================
+2026-06-09 16:05:56 - src.config - INFO - 多维评分完成！
+2026-06-09 16:05:56 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 16:05:56 - src.config - INFO - 记录数: 310
+2026-06-09 16:05:56 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 16:05:56 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 16:05:57 - src.config - INFO - ============================================================
+2026-06-09 16:05:57 - src.config - INFO - 开始智能匹配流程
+2026-06-09 16:05:57 - src.config - INFO - ============================================================
+2026-06-09 16:05:57 - src.config - INFO - 加载数据...
+2026-06-09 16:05:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:05:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:05:57 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 16:05:57 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 16:05:57 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 16:05:57 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 16:05:57 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 16:05:57 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 16:05:57 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 16:05:57 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 16:05:57 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 16:05:58 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 16:05:58 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 16:05:58 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 16:05:58 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 16:05:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:05:58 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:05:58 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 16:05:58 - src.config - INFO - ============================================================
+2026-06-09 16:05:58 - src.config - INFO - 智能匹配完成！
+2026-06-09 16:05:58 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 16:05:58 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 16:05:58 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 16:05:58 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 16:05:58 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 16:10:19 - src.config - INFO - ==================================================
+2026-06-09 16:10:19 - src.config - INFO - 开始数据预处理流程
+2026-06-09 16:10:19 - src.config - INFO - ==================================================
+2026-06-09 16:10:19 - src.config - INFO - 开始加载原始数据
+2026-06-09 16:10:19 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 16:10:19 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 16:10:19 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 16:10:19 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 16:10:19 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 16:10:19 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 16:10:19 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 16:10:19 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 16:10:19 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 16:10:19 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 16:10:19 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 16:10:19 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 16:10:19 - src.config - INFO - 加载停用词 342 个
+2026-06-09 16:10:19 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 16:10:19 - src.config - INFO - ------------------------------
+2026-06-09 16:10:19 - src.config - INFO - 预处理简历数据
+2026-06-09 16:10:19 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 16:10:19 - src.config - INFO - ------------------------------
+2026-06-09 16:10:19 - src.config - INFO - 预处理岗位数据
+2026-06-09 16:10:19 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 16:10:19 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 16:10:19 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 16:10:19 - src.config - INFO - ==================================================
+2026-06-09 16:10:19 - src.config - INFO - 预处理完成！
+2026-06-09 16:10:19 - src.config - INFO - 最终简历数: 31
+2026-06-09 16:10:19 - src.config - INFO - 最终岗位数: 10
+2026-06-09 16:10:20 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 16:10:22 - src.config - INFO - ============================================================
+2026-06-09 16:10:22 - src.config - INFO - 开始相似度计算流程
+2026-06-09 16:10:22 - src.config - INFO - ============================================================
+2026-06-09 16:10:22 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 16:10:22 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:10:22 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:10:22 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:10:22 - src.config - INFO - ==================================================
+2026-06-09 16:10:22 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 16:10:22 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 16:10:22 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 16:10:22 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 16:10:22 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 16:10:22 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 16:10:22 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 16:10:22 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 16:10:22 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 16:10:22 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 16:10:22 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 16:10:22 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 16:10:22 - src.config - INFO - ==================================================
+2026-06-09 16:10:22 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 16:10:22 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 16:10:22 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 16:10:22 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 16:10:22 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 16:10:22 - src.config - INFO - 计算文档向量...
+2026-06-09 16:10:22 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:10:22 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 16:10:22 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 16:10:22 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 16:10:22 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 16:10:22 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 16:10:22 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 16:10:22 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 16:10:22 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 16:10:22 - src.config - INFO - ============================================================
+2026-06-09 16:10:22 - src.config - INFO - 相似度计算流程完成
+2026-06-09 16:10:22 - src.config - INFO - ============================================================
+2026-06-09 16:10:22 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 16:10:23 - src.config - INFO - ============================================================
+2026-06-09 16:10:23 - src.config - INFO - 开始多维评分流程
+2026-06-09 16:10:23 - src.config - INFO - ============================================================
+2026-06-09 16:10:23 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 16:10:23 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:10:23 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:10:23 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 16:10:23 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 16:10:23 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 16:10:23 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - ----------------------------------------
+2026-06-09 16:10:23 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 16:10:23 - src.config - INFO - 合并所有维度评分...
+2026-06-09 16:10:23 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 16:10:23 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 16:10:23 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 16:10:23 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 16:10:23 - src.config - INFO - ============================================================
+2026-06-09 16:10:23 - src.config - INFO - 多维评分完成！
+2026-06-09 16:10:23 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 16:10:23 - src.config - INFO - 记录数: 310
+2026-06-09 16:10:23 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 16:10:24 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 16:10:25 - src.config - INFO - ============================================================
+2026-06-09 16:10:25 - src.config - INFO - 开始智能匹配流程
+2026-06-09 16:10:25 - src.config - INFO - ============================================================
+2026-06-09 16:10:25 - src.config - INFO - 加载数据...
+2026-06-09 16:10:25 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:10:25 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:10:25 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 16:10:25 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 16:10:25 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 16:10:25 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 16:10:25 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 16:10:25 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 16:10:25 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 16:10:25 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 16:10:25 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 16:10:25 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 16:10:25 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 16:10:25 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 16:10:25 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 16:10:25 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:10:25 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:10:25 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 16:10:25 - src.config - INFO - ============================================================
+2026-06-09 16:10:25 - src.config - INFO - 智能匹配完成！
+2026-06-09 16:10:25 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 16:10:25 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 16:10:25 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 16:10:25 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 16:10:25 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 16:21:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:21:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:21:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:21:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:28:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:28:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:28:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:28:40 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:29:35 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:29:35 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:29:35 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:29:35 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:33:15 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:33:15 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:33:15 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:33:15 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:35:09 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:35:09 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:35:09 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:35:09 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:37:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:37:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:37:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:37:37 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 16:39:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 16:39:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 16:39:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 16:39:47 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 17:09:44 - src.config - INFO - ==================================================
+2026-06-09 17:09:44 - src.config - INFO - 开始数据预处理流程
+2026-06-09 17:09:44 - src.config - INFO - ==================================================
+2026-06-09 17:09:44 - src.config - INFO - 开始加载原始数据
+2026-06-09 17:09:44 - src.config - INFO - 加载简历数据: 35 条
+2026-06-09 17:09:44 - src.config - INFO - 加载岗位数据: 10 条
+2026-06-09 17:09:45 - src.config - INFO - 简历空值统计: {'name': np.int64(1), 'education': np.int64(1), 'skills': np.int64(1), 'city': np.int64(1), 'certificates': np.int64(1), 'project_experience': np.int64(1), 'self_description': np.int64(1)}
+2026-06-09 17:09:45 - src.config - INFO - 开始清理简历数据，原始记录数: 35
+2026-06-09 17:09:45 - src.config - WARNING - 过滤 1 条: name 为空
+2026-06-09 17:09:45 - src.config - WARNING - 过滤 1 条: education 为空
+2026-06-09 17:09:45 - src.config - WARNING - 过滤 1 条: city 为空
+2026-06-09 17:09:45 - src.config - WARNING - 过滤 1 条: skills 为空
+2026-06-09 17:09:45 - src.config - INFO - 简历清理完成: 保留 31 条，移除 4 条
+2026-06-09 17:09:45 - src.config - INFO - 被过滤的简历ID: ['R031', 'R032', 'R033', 'R035']
+2026-06-09 17:09:45 - src.config - INFO - 开始清理岗位数据，原始记录数: 10
+2026-06-09 17:09:45 - src.config - INFO - 岗位清理完成: 保留 10 条，移除 0 条
+2026-06-09 17:09:45 - src.config - INFO - 加载停用词 342 个
+2026-06-09 17:09:45 - src.config - INFO - 加载技能别名映射 68 条
+2026-06-09 17:09:45 - src.config - INFO - ------------------------------
+2026-06-09 17:09:45 - src.config - INFO - 预处理简历数据
+2026-06-09 17:09:45 - src.config - INFO - 简历预处理完成，输出 31 条
+2026-06-09 17:09:45 - src.config - INFO - ------------------------------
+2026-06-09 17:09:45 - src.config - INFO - 预处理岗位数据
+2026-06-09 17:09:45 - src.config - INFO - 岗位预处理完成，输出 10 条
+2026-06-09 17:09:45 - src.config - INFO - 保存清洗后简历: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv
+2026-06-09 17:09:45 - src.config - INFO - 保存清洗后岗位: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv
+2026-06-09 17:09:45 - src.config - INFO - ==================================================
+2026-06-09 17:09:45 - src.config - INFO - 预处理完成！
+2026-06-09 17:09:45 - src.config - INFO - 最终简历数: 31
+2026-06-09 17:09:45 - src.config - INFO - 最终岗位数: 10
+2026-06-09 17:09:45 - src.config - INFO - ✅ preprocess 执行成功
+2026-06-09 17:09:48 - src.config - INFO - ============================================================
+2026-06-09 17:09:48 - src.config - INFO - 开始相似度计算流程
+2026-06-09 17:09:48 - src.config - INFO - ============================================================
+2026-06-09 17:09:48 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 17:09:48 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 17:09:48 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 17:09:49 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 17:09:49 - src.config - INFO - ==================================================
+2026-06-09 17:09:49 - src.config - INFO - 开始 TF-IDF 相似度计算
+2026-06-09 17:09:49 - src.config - INFO - 构建语料库完成，共 41 条文本
+2026-06-09 17:09:49 - src.config - INFO - 开始训练 TF-IDF 模型...
+2026-06-09 17:09:49 - src.config - INFO - TF-IDF 模型训练完成，特征维度: 592
+2026-06-09 17:09:49 - src.config - INFO - 分离矩阵: 简历 31 条, 岗位 10 条
+2026-06-09 17:09:49 - src.config - INFO - 计算 TF-IDF 余弦相似度...
+2026-06-09 17:09:49 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 17:09:49 - src.config - INFO - 百分位映射完成，分数范围: [18.06, 99.84], 均值: 50.00, 中位数: 50.00
+2026-06-09 17:09:49 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 17:09:49 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_vectorizer.pkl
+2026-06-09 17:09:49 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/tfidf_matrix.pkl
+2026-06-09 17:09:49 - src.config - INFO - TF-IDF 相似度计算完成
+2026-06-09 17:09:49 - src.config - INFO - ==================================================
+2026-06-09 17:09:49 - src.config - INFO - 开始 Word2Vec 相似度计算
+2026-06-09 17:09:49 - src.config - INFO - 准备训练数据完成，共 41 个句子
+2026-06-09 17:09:49 - src.config - INFO - 开始训练 Word2Vec 模型...
+2026-06-09 17:09:49 - src.config - INFO - 参数: vector_size=100, window=5, min_count=1
+2026-06-09 17:09:49 - src.config - INFO - Word2Vec 模型训练完成，词汇量: 227
+2026-06-09 17:09:49 - src.config - INFO - 计算文档向量...
+2026-06-09 17:09:49 - src.config - INFO - 文档向量计算完成: 简历 31 条, 岗位 10 条
+2026-06-09 17:09:49 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/resume_vectors.pkl
+2026-06-09 17:09:49 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/job_vectors.pkl
+2026-06-09 17:09:49 - src.config - INFO - 计算 Word2Vec 余弦相似度...
+2026-06-09 17:09:49 - src.config - INFO - 相似度矩阵计算完成，形状: (31, 10)
+2026-06-09 17:09:49 - src.config - INFO - 相似度归一化完成，原始范围: [-0.1146, 0.7624], 分数范围: [0.00, 100.00]
+2026-06-09 17:09:49 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 17:09:49 - src.config - INFO - Pickle 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/features/word2vec_model.pkl
+2026-06-09 17:09:49 - src.config - INFO - Word2Vec 相似度计算完成
+2026-06-09 17:09:49 - src.config - INFO - ============================================================
+2026-06-09 17:09:49 - src.config - INFO - 相似度计算流程完成
+2026-06-09 17:09:49 - src.config - INFO - ============================================================
+2026-06-09 17:09:49 - src.config - INFO - ✅ similarity 执行成功
+2026-06-09 17:09:50 - src.config - INFO - ============================================================
+2026-06-09 17:09:50 - src.config - INFO - 开始多维评分流程
+2026-06-09 17:09:50 - src.config - INFO - ============================================================
+2026-06-09 17:09:50 - src.config - INFO - 加载清洗后的数据...
+2026-06-09 17:09:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 17:09:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 17:09:50 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条
+2026-06-09 17:09:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/tfidf_scores.csv (31 条记录)
+2026-06-09 17:09:50 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/word2vec_scores.csv (31 条记录)
+2026-06-09 17:09:50 - src.config - INFO - 相似度分数合并完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - ----------------------------------------
+2026-06-09 17:09:50 - src.config - INFO - 计算技能匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 技能匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 计算学历匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 学历匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 计算经验匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 经验匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 计算城市匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 城市匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 计算薪资匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 薪资匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 计算证书匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 证书匹配计算完成，共 310 条记录
+2026-06-09 17:09:50 - src.config - INFO - 合并所有维度评分...
+2026-06-09 17:09:50 - src.config - INFO - 合并完成，共 310 条记录，12 个字段
+2026-06-09 17:09:50 - src.config - INFO - 计算综合匹配分数...
+2026-06-09 17:09:50 - src.config - INFO - 综合分数范围: [28.61, 95.69], 均值: 50.52
+2026-06-09 17:09:50 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 17:09:50 - src.config - INFO - ============================================================
+2026-06-09 17:09:50 - src.config - INFO - 多维评分完成！
+2026-06-09 17:09:50 - src.config - INFO - 输出文件: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv
+2026-06-09 17:09:50 - src.config - INFO - 记录数: 310
+2026-06-09 17:09:50 - src.config - INFO - 综合分数统计: 最高 95.69, 最低 28.61, 平均 50.52
+2026-06-09 17:09:50 - src.config - INFO - ✅ scoring 执行成功
+2026-06-09 17:09:51 - src.config - INFO - ============================================================
+2026-06-09 17:09:51 - src.config - INFO - 开始智能匹配流程
+2026-06-09 17:09:51 - src.config - INFO - ============================================================
+2026-06-09 17:09:51 - src.config - INFO - 加载数据...
+2026-06-09 17:09:51 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-09 17:09:51 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-09 17:09:51 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/scores/dimension_scores.csv (310 条记录)
+2026-06-09 17:09:51 - src.config - INFO - 数据加载完成: 简历 31 条, 岗位 10 条, 评分 310 条
+2026-06-09 17:09:51 - src.config - INFO - 计算学生视角 Top-5 岗位推荐...
+2026-06-09 17:09:51 - src.config - INFO - 学生视角匹配完成，共 155 条记录
+2026-06-09 17:09:51 - src.config - INFO - 计算岗位视角 Top-5 候选人推荐...
+2026-06-09 17:09:51 - src.config - INFO - 岗位视角匹配完成，共 50 条记录
+2026-06-09 17:09:51 - src.config - INFO - 构建带推荐理由的完整结果...
+2026-06-09 17:09:51 - src.config - INFO - 开始生成推荐理由...
+2026-06-09 17:09:51 - src.config - INFO - 已生成 100/310 条推荐理由
+2026-06-09 17:09:52 - src.config - INFO - 已生成 200/310 条推荐理由
+2026-06-09 17:09:52 - src.config - INFO - 已生成 300/310 条推荐理由
+2026-06-09 17:09:52 - src.config - INFO - 推荐理由生成完成，共 310 条
+2026-06-09 17:09:52 - src.config - INFO - 完整结果构建完成，共 310 条记录
+2026-06-09 17:09:52 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-09 17:09:52 - src.config - INFO - CSV 保存成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-09 17:09:52 - src.config - INFO - 结果保存完成: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv, /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv
+2026-06-09 17:09:52 - src.config - INFO - ============================================================
+2026-06-09 17:09:52 - src.config - INFO - 智能匹配完成！
+2026-06-09 17:09:52 - src.config - INFO - 学生视角推荐数: 155
+2026-06-09 17:09:52 - src.config - INFO - 岗位视角推荐数: 50
+2026-06-09 17:09:52 - src.config - INFO - 完整结果记录数: 310
+2026-06-09 17:09:52 - src.config - INFO - 综合分数范围: [28.61, 95.69]
+2026-06-09 17:09:52 - src.config - INFO - ✅ matcher 执行成功
+2026-06-09 17:31:28 - src.config - INFO - ============================================================
+2026-06-09 17:31:28 - src.config - INFO - 开始 PySpark 完整分布式处理作业
+2026-06-09 17:31:28 - src.config - INFO - ============================================================
+2026-06-09 17:31:41 - src.config - INFO - Spark 会话创建成功: 3.5.1
+2026-06-09 17:31:41 - src.config - INFO - Spark Master: local[*]
+2026-06-09 17:31:41 - src.config - INFO - ----------------------------------------
+2026-06-09 17:31:41 - src.config - INFO - 读取原始数据
+2026-06-09 17:31:41 - src.config - INFO - ----------------------------------------
+2026-06-09 17:31:56 - src.config - INFO - 从 HDFS 读取成功: /resume_matching/raw_data/resumes.csv, 行数: 35
+2026-06-09 17:31:57 - src.config - INFO - 从 HDFS 读取成功: /resume_matching/raw_data/jobs.csv, 行数: 10
+2026-06-09 17:31:57 - src.config - INFO - ----------------------------------------
+2026-06-09 17:31:57 - src.config - INFO - 数据清洗
+2026-06-09 17:31:57 - src.config - INFO - ----------------------------------------
+2026-06-09 17:31:57 - src.config - INFO - 清洗简历数据...
+2026-06-09 17:32:00 - src.config - INFO - 清洗后简历数: 34
+2026-06-09 17:32:00 - src.config - INFO - 清洗岗位数据...
+2026-06-09 17:32:01 - src.config - INFO - 清洗后岗位数: 10
+2026-06-09 17:32:01 - src.config - INFO - ==================================================
+2026-06-09 17:32:01 - src.config - INFO - Spark MLlib TF-IDF 相似度计算
+2026-06-09 17:32:01 - src.config - INFO - ==================================================
+2026-06-09 17:32:11 - src.config - ERROR - Spark 作业执行失败: [AMBIGUOUS_REFERENCE] Reference `tfidf_features` is ambiguous, could be: [`tfidf_features`, `tfidf_features`].
+2026-06-09 17:32:12 - src.config - INFO - Spark 会话已关闭
+2026-06-09 17:36:21 - src.config - INFO - ============================================================
+2026-06-09 17:36:21 - src.config - INFO - 开始 PySpark 完整分布式处理作业
+2026-06-09 17:36:21 - src.config - INFO - ============================================================
+2026-06-09 17:36:30 - src.config - INFO - Spark 会话创建成功: 3.5.1
+2026-06-09 17:36:30 - src.config - INFO - Spark Master: local[*]
+2026-06-09 17:36:30 - src.config - INFO - ----------------------------------------
+2026-06-09 17:36:30 - src.config - INFO - 读取原始数据
+2026-06-09 17:36:30 - src.config - INFO - ----------------------------------------
+2026-06-09 17:36:45 - src.config - INFO - 从 HDFS 读取成功: /resume_matching/raw_data/resumes.csv, 行数: 35
+2026-06-09 17:36:48 - src.config - INFO - 从 HDFS 读取成功: /resume_matching/raw_data/jobs.csv, 行数: 10
+2026-06-09 17:36:48 - src.config - INFO - ----------------------------------------
+2026-06-09 17:36:48 - src.config - INFO - 数据清洗
+2026-06-09 17:36:48 - src.config - INFO - ----------------------------------------
+2026-06-09 17:36:48 - src.config - INFO - 清洗简历数据...
+2026-06-09 17:36:50 - src.config - INFO - 清洗后简历数: 34
+2026-06-09 17:36:50 - src.config - INFO - 清洗岗位数据...
+2026-06-09 17:36:50 - src.config - INFO - 清洗后岗位数: 10
+2026-06-09 17:36:50 - src.config - INFO - ==================================================
+2026-06-09 17:36:50 - src.config - INFO - Spark MLlib TF-IDF 相似度计算
+2026-06-09 17:36:50 - src.config - INFO - ==================================================
+2026-06-09 17:37:02 - src.config - INFO - TF-IDF 相似度计算完成，共 340 条
+2026-06-09 17:37:02 - src.config - INFO - ==================================================
+2026-06-09 17:37:02 - src.config - INFO - Spark MLlib Word2Vec 相似度计算
+2026-06-09 17:37:02 - src.config - INFO - ==================================================
+2026-06-09 17:37:07 - src.config - INFO - Word2Vec 相似度计算完成，共 340 条
+2026-06-09 17:37:07 - src.config - INFO - ----------------------------------------
+2026-06-09 17:37:07 - src.config - INFO - 多维评分
+2026-06-09 17:37:07 - src.config - INFO - ----------------------------------------
+2026-06-09 17:37:07 - src.config - INFO - 计算技能匹配分...
+2026-06-09 17:37:08 - src.config - INFO - 计算学历匹配分...
+2026-06-09 17:37:09 - src.config - INFO - 计算经验匹配分...
+2026-06-09 17:37:09 - src.config - INFO - 计算城市匹配分...
+2026-06-09 17:37:11 - src.config - ERROR - Spark 作业执行失败: [AMBIGUOUS_REFERENCE] Reference `city` is ambiguous, could be: [`city`, `city`].
+2026-06-09 17:37:12 - src.config - INFO - Spark 会话已关闭
+2026-06-09 17:40:25 - src.config - INFO - ============================================================
+2026-06-09 17:40:25 - src.config - INFO - 开始 PySpark 完整分布式处理
+2026-06-09 17:40:25 - src.config - INFO - ============================================================
+2026-06-09 17:40:32 - src.config - INFO - Spark 会话创建成功: 3.5.1
+2026-06-09 17:40:45 - src.config - INFO - 读取成功: /resume_matching/raw_data/resumes.csv, 行数: 35
+2026-06-09 17:40:45 - src.config - INFO - 读取成功: /resume_matching/raw_data/jobs.csv, 行数: 10
+2026-06-09 17:40:45 - src.config - INFO - 清洗简历数据...
+2026-06-09 17:40:47 - src.config - INFO - 清洗后简历数: 34
+2026-06-09 17:40:47 - src.config - INFO - 清洗岗位数据...
+2026-06-09 17:40:48 - src.config - INFO - 清洗后岗位数: 10
+2026-06-09 17:40:48 - src.config - INFO - Spark MLlib TF-IDF 相似度计算
+2026-06-09 17:40:54 - src.config - INFO - Spark MLlib Word2Vec 相似度计算
+2026-06-09 17:40:56 - src.config - INFO - 计算技能匹配分...
+2026-06-09 17:40:56 - src.config - INFO - 计算学历匹配分...
+2026-06-09 17:40:56 - src.config - INFO - 计算经验匹配分...
+2026-06-09 17:40:56 - src.config - INFO - 计算城市匹配分...
+2026-06-09 17:40:56 - src.config - INFO - 计算综合匹配分...
+2026-06-09 17:40:57 - src.config - INFO - 计算 Top-5 匹配...
+2026-06-09 17:40:59 - src.config - INFO - 保存成功: /resume_matching/results/cleaned_resumes
+2026-06-09 17:41:02 - src.config - INFO - 保存成功: /resume_matching/results/cleaned_jobs
+2026-06-09 17:41:08 - src.config - INFO - 保存成功: /resume_matching/results/tfidf_scores
+2026-06-09 17:41:10 - src.config - INFO - 保存成功: /resume_matching/results/word2vec_scores
+2026-06-09 17:41:28 - src.config - INFO - 保存成功: /resume_matching/results/final_scores
+2026-06-09 17:41:32 - src.config - INFO - 保存成功: /resume_matching/results/student_matches
+2026-06-09 17:41:50 - src.config - INFO - 保存成功: /resume_matching/results/job_matches
+2026-06-09 17:41:50 - src.config - INFO - ============================================================
+2026-06-09 17:41:50 - src.config - INFO - PySpark 作业执行完成
+2026-06-09 17:41:50 - src.config - INFO - 清洗后简历: 34
+2026-06-09 17:41:51 - src.config - INFO - 清洗后岗位: 10
+2026-06-09 17:41:52 - src.config - INFO - 最终评分: 340 条
+2026-06-10 15:31:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-10 15:31:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-10 15:31:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-10 15:31:45 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
+2026-06-12 11:09:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_resumes.csv (31 条记录)
+2026-06-12 11:09:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/cleaned/cleaned_jobs.csv (10 条记录)
+2026-06-12 11:09:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/top_matches.csv (205 条记录)
+2026-06-12 11:09:42 - src.config - INFO - CSV 加载成功: /home/aodiary/PycharmProjects/resume_matching_project/output/explainable_results.csv (310 条记录)
